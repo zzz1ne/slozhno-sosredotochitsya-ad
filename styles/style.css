@@ -10,7 +10,6 @@
 .header,
 .footer {
   display: grid;
-  block-size: 100vh;
   block-size: 100dvh;
   min-block-size: 668px;
   padding: var(--page-padding);
@@ -114,7 +113,7 @@
 }
 
 .header__title {
-  text-shadow: 4px 4px 0 var(--accent-color);
+  text-shadow: 4px 4px 0 #ff0070;
 }
 
 .title-decor {
@@ -187,7 +186,7 @@
 }
 
 .footer__title {
-  text-shadow: 2px 2px 0 var(--accent-color);
+  text-shadow: 2px 2px 0 #ff0070;
 }
 
 @media (width < 375px) {
